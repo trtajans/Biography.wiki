@@ -1,0 +1,1 @@
+![](https://commons.wikimedia.org/wiki/File:Salih_KURT_Biography.jpg?fbclid=IwAR2sqUygTqJ4ffJn6F0LlqeYXRap16nmL1IzEjn9QonEYg5FFk6aQYlui5o#filelinks)
